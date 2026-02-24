@@ -76,7 +76,7 @@ WindowsFormsApp5/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/pos-transaction-system.git
+   https://github.com/mussabaskari/Resturant-POS-Transaction-OOPS.git
    ```
 2. Open the project in Visual Studio
 
